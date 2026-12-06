@@ -21,5 +21,6 @@ Benefits include the "Standard Savings Account" plus "with Insurance".
 5. **computeBalanceWithInterest()** - returns new balance by computing the balance plus the interest depending on the interest rate.
 6. **showInfo()** - Returns details of account number, account name, and balance.
 
-# UML Diagram:
-Develop a decorator pattern approach that will implement the given UML diagram:
+# UML:
+<img width="1135" height="742" alt="image" src="https://github.com/user-attachments/assets/a5ca0a3c-a71b-4e4c-9df6-948e7003182c" />
+
